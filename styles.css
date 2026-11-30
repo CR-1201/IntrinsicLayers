@@ -169,3 +169,10 @@
 a.resource-card { transition: border-color .2s, background-color .2s; }
 a.resource-card:hover { border-color: var(--lime); background-color: #6360bf20; }
 a.resource-card:hover .resource-copy > span { color: var(--pale); }
+
+.paper-pages { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 460px; margin-top: 30px; }
+.paper-page { display: block; flex: 0 0 calc((100% - 40px) / 5); min-width: 0; padding: 3px; background: #fff; border: 1px solid #d7d2df; border-radius: 3px; box-shadow: 0 7px 17px #0004; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.paper-page img { display: block; width: 100%; height: auto; aspect-ratio: 612 / 792; object-fit: contain; background: #fff; }
+.paper-page:hover { transform: translateY(-4px); border-color: var(--lime); box-shadow: 0 10px 20px #0006, 0 0 0 1px var(--lime); }
+@media (max-width: 520px) { .paper-pages { gap: 7px; margin-top: 25px; } .paper-page { flex-basis: calc((100% - 28px) / 5); padding: 2px; } }
+@media (prefers-reduced-motion: reduce) { .paper-page { transition: none; } .paper-page:hover { transform: none; } }
