@@ -165,3 +165,7 @@
 .figure-open.figure-dark-dataset,.figure-open.figure-dark-dataset>img { background:#111116; }
 #lightbox[data-figure-theme="method"] .lightbox-image-wrap { background:#090a0d; }
 #lightbox[data-figure-theme="dataset"] .lightbox-image-wrap { background:#111116; }
+
+a.resource-card { transition: border-color .2s, background-color .2s; }
+a.resource-card:hover { border-color: var(--lime); background-color: #6360bf20; }
+a.resource-card:hover .resource-copy > span { color: var(--pale); }

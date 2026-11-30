@@ -26,7 +26,40 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": false,
     "editPresetLabel": "Blue paint",
-    "objectName": "Tractor"
+    "objectName": "Tractor",
+    "unchangedGroups": [
+      {
+        "objectId": "tractor",
+        "objectName": "Tractor",
+        "maps": [
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/paper-explorer-scenes/tractor/normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/paper-explorer-scenes/tractor/metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/paper-explorer-scenes/tractor/roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/paper-explorer-scenes/tractor/transmission.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/paper-explorer-scenes/tractor/emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "plant",
@@ -55,7 +88,40 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": false,
     "editPresetLabel": "Metal pot",
-    "objectName": "Potted plant"
+    "objectName": "Potted plant",
+    "unchangedGroups": [
+      {
+        "objectId": "plant",
+        "objectName": "Potted plant",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/paper-explorer-scenes/plant/albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/paper-explorer-scenes/plant/normal.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/paper-explorer-scenes/plant/roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/paper-explorer-scenes/plant/transmission.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/paper-explorer-scenes/plant/emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "folding-table",
@@ -92,7 +158,35 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Clear, smooth legs",
-    "objectName": "Folding table"
+    "objectName": "Folding table",
+    "unchangedGroups": [
+      {
+        "objectId": "folding-table",
+        "objectName": "Folding table",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/paper-explorer-scenes/folding-table/albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/paper-explorer-scenes/folding-table/normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/paper-explorer-scenes/folding-table/metalness.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/paper-explorer-scenes/folding-table/emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "glass",
@@ -129,7 +223,35 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Opaque orange cup",
-    "objectName": "Glass cup"
+    "objectName": "Glass cup",
+    "unchangedGroups": [
+      {
+        "objectId": "glass",
+        "objectName": "Glass cup",
+        "maps": [
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/paper-explorer-scenes/glass/normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/paper-explorer-scenes/glass/metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/paper-explorer-scenes/glass/roughness.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/paper-explorer-scenes/glass/emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "teaser-courtyard",
@@ -184,7 +306,71 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Wood texture + Glass · 0.97",
-    "objectName": "Cat figurine + Floral jug"
+    "objectName": "Cat figurine + Floral jug",
+    "unchangedGroups": [
+      {
+        "objectId": "A",
+        "objectName": "Cat figurine",
+        "maps": [
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/A-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/A-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/A-roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/explorer/A-transmission.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/A-emission.webp"
+          }
+        ]
+      },
+      {
+        "objectId": "C",
+        "objectName": "Floral jug",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/C-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/C-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/C-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/C-roughness.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/C-emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "teaser-kitchen",
@@ -239,7 +425,71 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Metal vase · 1 + Glass · 0.97",
-    "objectName": "Blossom vase + Floral jug"
+    "objectName": "Blossom vase + Floral jug",
+    "unchangedGroups": [
+      {
+        "objectId": "B",
+        "objectName": "Blossom vase",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/B-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/B-normal.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/B-roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/explorer/B-transmission.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/B-emission.webp"
+          }
+        ]
+      },
+      {
+        "objectId": "C",
+        "objectName": "Floral jug",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/C-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/C-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/C-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/C-roughness.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/C-emission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "teaser-living-room",
@@ -294,7 +544,71 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Glass · 0.97 + Cyan screen · 8",
-    "objectName": "Floral jug + Retro robot"
+    "objectName": "Floral jug + Retro robot",
+    "unchangedGroups": [
+      {
+        "objectId": "C",
+        "objectName": "Floral jug",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/C-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/C-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/C-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/C-roughness.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/C-emission.webp"
+          }
+        ]
+      },
+      {
+        "objectId": "D",
+        "objectName": "Retro robot",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/D-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/D-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/D-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/D-roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/explorer/D-transmission.webp"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "teaser-studio",
@@ -349,6 +663,70 @@ window.intrinsicEditInsertCases = [
     ],
     "appliedTogether": true,
     "editPresetLabel": "Metal vase · 1 + Cyan screen · 8",
-    "objectName": "Blossom vase + Retro robot"
+    "objectName": "Blossom vase + Retro robot",
+    "unchangedGroups": [
+      {
+        "objectId": "B",
+        "objectName": "Blossom vase",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/B-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/B-normal.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/B-roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/explorer/B-transmission.webp"
+          },
+          {
+            "id": "emission",
+            "label": "Emission",
+            "src": "assets/explorer/B-emission.webp"
+          }
+        ]
+      },
+      {
+        "objectId": "D",
+        "objectName": "Retro robot",
+        "maps": [
+          {
+            "id": "albedo",
+            "label": "Albedo",
+            "src": "assets/explorer/D-albedo.webp"
+          },
+          {
+            "id": "normal",
+            "label": "Normal",
+            "src": "assets/explorer/D-normal.webp"
+          },
+          {
+            "id": "metalness",
+            "label": "Metalness",
+            "src": "assets/explorer/D-metalness.webp"
+          },
+          {
+            "id": "roughness",
+            "label": "Roughness",
+            "src": "assets/explorer/D-roughness.webp"
+          },
+          {
+            "id": "transmission",
+            "label": "Transmission",
+            "src": "assets/explorer/D-transmission.webp"
+          }
+        ]
+      }
+    ]
   }
 ];
