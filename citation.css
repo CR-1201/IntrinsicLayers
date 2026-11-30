@@ -1,0 +1,15 @@
+.citation-section { padding-top: 48px; }
+.citation-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.citation-heading h2 { margin: 0; font-size: 36px; }
+.citation-copy { flex-shrink: 0; padding: 11px 17px; border: 1px solid var(--lime); border-radius: 5px; color: var(--lime); font-size: 14px; }
+.citation-copy:hover, .citation-copy.is-copied { background: var(--lime); color: #17151c; }
+.citation-code { margin: 0; padding: 28px; border: 1px solid #494251; border-radius: 8px; background: #121217; color: #dfdce9; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.75 var(--body); tab-size: 2; }
+.citation-code code { font: inherit; }
+.citation-status { min-height: 24px; margin: 9px 0 0; font-size: 14px; color: var(--pale); }
+@media (max-width: 760px) {
+  .citation-section { padding-top: 30px; }
+  .citation-heading { gap: 12px; }
+  .citation-heading h2 { font-size: 30px; }
+  .citation-copy { padding: 10px 12px; }
+  .citation-code { padding: 18px; }
+}
